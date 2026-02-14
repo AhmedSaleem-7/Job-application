@@ -1,0 +1,4 @@
+EMAIL_HOST_USER = 'ahmsalc1234@gmail.com'
+EMAIL_HOST_PASSWORD = 'gsswlakraffrhyun'
+EMAIL_HOST = 'smtp.gmail.com'
+EMAIL_PORT = 587
